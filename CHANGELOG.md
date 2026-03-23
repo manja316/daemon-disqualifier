@@ -1,5 +1,36 @@
 # Changelog
 
+## [1.1.0](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/compare/v1.0.3...v1.1.0) (2026-03-23)
+
+
+### Features
+
+* **cron:** run synthetic repo updates without comment edits ([78b560f](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/78b560f0c2fe37f80bf73e525a4599746e543bea))
+* run cron via repo octokit and remove commentId tracking ([c1143b0](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/c1143b0dfbb6de4265096406188205537c030908))
+
+
+### Bug Fixes
+
+* **ci:** align deploy action target and manifest prepare ([33bca45](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/33bca45c9f7209165dfbd04085a6ac24d6e9ddb1))
+* **ci:** setup deno before install-time manifest generation ([4ffda04](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/4ffda04e3704ce74e420683ca327fb8e194737f5))
+* **ci:** use artifact branch deploy actions ([47ed477](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/47ed47713f2cb0b1a6e8cb206a616e76383cb366))
+* correct deploy plugin entrypoint ([32abde7](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/32abde77c2f3515ba1193bf464c5f414a58e6263))
+* **cron:** align synthetic event to issue_comment.edited ([06b77f5](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/06b77f5572c47049b0d963cdb6613c567d61c9ed))
+* **cron:** resolve plugin manifests from dist branches ([f8fd1f0](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/f8fd1f0a871e81a2fb5e5788136a387e381e8c0d))
+* **cron:** resolve plugin manifests from dist branches ([b8de72f](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/b8de72f151a01b781f6b9636d3354fb633c79103))
+* generate manifest on install for tests and deploy ([0852d1b](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/0852d1bfc7f582eed867078918a5284fbfbfc91e))
+* inline manifest prepare and target deploy action main ([b2b5b03](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/b2b5b030b56afe2d9cc3654b0fb01d38d97fe179))
+* **knip:** use bunx for manifest prepare script ([957121e](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/957121e4b2f2a4f9a1272d25e2a80f19232a4bdd))
+* **manifest:** derive short_name from CI repository context ([ab39dbb](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/ab39dbb7ffd0455d7353b8df03288600273bcc7d))
+* pin manifest workflow to issue-27 deploy action ([9af36e3](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/9af36e3a294a04faa7c0cb2ce7bcf55080695b2e))
+* **prepare:** use published manifest tool dist-tag ([cdd4a73](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/cdd4a7343a76ff632bd1ba2b42e40c5b4861821c))
+* set deploy action ref to [@main](https://github.com/main) ([0f52b19](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/0f52b19abe4f5d324bf7c5236893984a63aced10))
+* sync manifest workflow metadata for issue 27 ([0730658](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/073065864fda684b43fd20e48c888b900da2c042))
+* sync workflow skipBotEvents and parameter metadata ([0c90a82](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/0c90a82577a74bc6bf43adeb69033c001c49c8fb))
+* sync workflow skipBotEvents and parameter metadata ([d092b62](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/d092b62b2dbf995b17c01d89d9bf0ded9beb12c0))
+* **workflows:** pin deploy action ref and source branch input ([8d21980](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/8d219809e840abb44b6b398f46d8b700d9e84569))
+* **workflows:** use artifact deploy action branch for dist publish ([f13f2d7](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/commit/f13f2d78ee28ba443c0be24bfb41b22645fbde7c))
+
 ## 1.0.3 (2026-01-02)
 
 
